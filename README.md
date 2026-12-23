@@ -1,4 +1,4 @@
-![logo](https://github.com/AyushShrivastava2808/AyushShrivastava2808/blob/main/github.png)
+<!-- ![logo](https://github.com/AyushShrivastava2808/AyushShrivastava2808/blob/main/github.png)
 
 # 💫 About Me:
 Hi 👋, I'm Ayush Shrivastava<br>
@@ -18,6 +18,73 @@ Hi 👋, I'm Ayush Shrivastava<br>
 ---
 [![](https://komarev.com/ghpvc/?username=AyushShrivastava2808&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![snake](https://raw.githubusercontent.com/AyushShrivastava2808/AyushShrivastava2808/output/snake-purple.svg) -->
 
-![snake](https://raw.githubusercontent.com/AyushShrivastava2808/AyushShrivastava2808/output/snake-purple.svg)
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:7F5AF0&height=230&section=header&text=Ayush%20Shrivastava&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20%7C%20Data%20%7C%20Full%20Stack&descAlignY=58" width="100%" alt="Ayush Shrivastava" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=7F5AF0&center=true&vCenter=true&width=600&lines=Code.+Build.+Break.+Fix.+Repeat.+%E2%9A%A1;AI%2FML+enthusiast+%E2%9D%A4%EF%B8%8F;Building+with+Python%2C+React+and+Node.js" alt="Typing intro" />
+
+<img src="https://komarev.com/ghpvc/?username=AyushShrivastava2808&color=7F5AF0&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+
+</div>
+
+## 👨‍💻 About Me
+
+```python
+class Ayush:
+    name  = "Ayush Shrivastava"
+    loves = ["AI/ML", "Web Development"]
+    motto = "Code. Build. Break. Fix. Repeat."
+```
+
+## 🛠️ Tech Arsenal
+
+<div align="center">
+
+| Area | Stack |
+|:---:|:---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,java,c,js,html,css,powershell" alt="Languages" /> |
+| **AI / ML** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,anaconda" alt="AI and ML tools" /> |
+| **Web** | <img src="https://skillicons.dev/icons?i=react,redux,tailwind,vite,nodejs,express,fastapi" alt="Web tools" /> |
+| **Data & Cloud** | <img src="https://skillicons.dev/icons?i=mysql,mongodb,kafka,aws,vercel" alt="Data and cloud tools" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,postman,figma,jest,arduino,raspberrypi" alt="Other tools" /> |
+
+`Keras` `NumPy` `Pandas` `SciPy` `Matplotlib` `Plotly` `MLflow` `Streamlit` `Spark` `Airflow` `Power BI` `Render`
+
+</div>
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.shion.dev/api?username=AyushShrivastava2808&theme=tokyonight&show_icons=true&hide_border=true" alt="GitHub stats" />
+<img width="49%" src="https://streak-stats.demolab.com/?user=AyushShrivastava2808&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=AyushShrivastava2808&theme=tokyonight&layout=compact&hide_border=true" alt="Top languages" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AyushShrivastava2808&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+
+</div>
+
+## 🌌 3D Contributions
+
+<div align="center">
+<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" />
+</div>
+
+## ⚡ Recent Activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/AyushShrivastava2808/AyushShrivastava2808/output/snake-purple.svg" alt="Contribution snake" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,50:302b63,100:0f0c29&height=120&section=footer" width="100%" alt="" />
+
+</div>

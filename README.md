@@ -23,89 +23,145 @@ Hi 👋, I'm Ayush Shrivastava<br>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:1a1033,100:8B5CF6&height=220&text=Ayush%20Shrivastava&fontSize=48&fontColor=ffffff&animation=fadeIn" width="100%" alt="Ayush Shrivastava" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050A16,100:0B1A33&height=240&text=Ayush%20Shrivastava&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Engineer%20%26%20Software%20Developer&descSize=22&descAlignY=62" width="100%" alt="Ayush Shrivastava, AI Engineer and Software Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+Welcome+to+my+profile;Code.+Build.+Break.+Fix.+Repeat.+%E2%9A%A1;AI%2FML+%E2%9D%A4%EF%B8%8F" alt="Typing intro" />
+<h3>Engineering the Future with AI.</h3>
 
 <p>
-<a href="#-about-me"><img src="https://img.shields.io/badge/About-1a1033?style=for-the-badge" alt="About" /></a>
-<a href="#-tech-stack"><img src="https://img.shields.io/badge/Tech_Stack-4c1d95?style=for-the-badge" alt="Tech Stack" /></a>
-<a href="#-github-stats"><img src="https://img.shields.io/badge/Stats-8B5CF6?style=for-the-badge" alt="Stats" /></a>
+<a href="https://www.linkedin.com/in/ayush-shrivastava-3bb48a304">LinkedIn</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="https://github.com/AyushShrivastava2808">GitHub</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="mailto:ayushshrivastava2808@gmail.com">Email</a>
 </p>
 
 </div>
 
-## 💫 About Me
+## About me
 
-<img align="right" width="340" alt="coding" src="https://imgs.search.brave.com/yognJRlfAbej1wjiuFxDzp8fUAgwsAhiPGjlGHUij78/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9taXIt/czMtY2RuLWNmLmJl/aGFuY2UubmV0L3By/b2plY3RfbW9kdWxl/cy9zb3VyY2UvMDZm/MjFhMTYxOTIxOTE5/LjYzY2Q3ODg3ZDBh/NzAuZ2lm.gif" />
+I’m a Computer Science undergraduate at **KIET Deemed to be University**, focused on AI engineering and software development. My main interests are **Generative AI, agentic systems, Retrieval-Augmented Generation, LLMs and Machine Learning**.
 
-```yaml
-name: Ayush Shrivastava
-loves: [AI, Machine Learning]
-motto: Code. Build. Break. Fix. Repeat.
-```
+I like turning these ideas into practical applications, with attention to the engineering around the model: retrieval, APIs, interfaces and data. I’m continually exploring new AI tools and better ways to build with them.
 
-<br clear="right"/>
+## Technical expertise
 
-## 🚀 Tech Stack
+**Languages**<br>
+<img src="https://img.shields.io/badge/Python-0B1A33?style=flat-square&logo=python&logoColor=4DA3FF" alt="Python" />
+<img src="https://img.shields.io/badge/Java-0B1A33?style=flat-square&logo=openjdk&logoColor=4DA3FF" alt="Java" />
+<img src="https://img.shields.io/badge/JavaScript-0B1A33?style=flat-square&logo=javascript&logoColor=4DA3FF" alt="JavaScript" />
+<img src="https://img.shields.io/badge/C-0B1A33?style=flat-square&logo=c&logoColor=4DA3FF" alt="C" />
 
-<details open>
-<summary><b>💻 Languages</b></summary>
-<br>
-<img src="https://skillicons.dev/icons?i=c,java,py,js,html,css,powershell" alt="C, Java, Python, JavaScript, HTML, CSS, PowerShell" />
-</details>
+**Generative and agentic AI**<br>
+<img src="https://img.shields.io/badge/LangChain-0B1A33?style=flat-square&logo=langchain&logoColor=4DA3FF" alt="LangChain" />
+<img src="https://img.shields.io/badge/LangGraph-0B1A33?style=flat-square&logo=langgraph&logoColor=4DA3FF" alt="LangGraph" />
+<img src="https://img.shields.io/badge/Hugging%20Face-0B1A33?style=flat-square&logo=huggingface&logoColor=4DA3FF" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/LLMs-0B1A33?style=flat-square" alt="LLMs" />
+<img src="https://img.shields.io/badge/RAG-0B1A33?style=flat-square" alt="RAG" />
+<img src="https://img.shields.io/badge/AI%20Agents-0B1A33?style=flat-square" alt="AI Agents" />
+<img src="https://img.shields.io/badge/Prompt%20Engineering-0B1A33?style=flat-square" alt="Prompt Engineering" />
+<img src="https://img.shields.io/badge/FAISS-0B1A33?style=flat-square" alt="FAISS" />
+<img src="https://img.shields.io/badge/Vector%20Databases-0B1A33?style=flat-square" alt="Vector Databases" />
 
-<details>
-<summary><b>🤖 AI / ML and Data</b></summary>
-<br>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,anaconda,kafka" alt="PyTorch, TensorFlow, scikit-learn, OpenCV, Anaconda, Kafka" />
-<br><br>
+**Machine learning and data**<br>
+<img src="https://img.shields.io/badge/PyTorch-0B1A33?style=flat-square&logo=pytorch&logoColor=4DA3FF" alt="PyTorch" />
+<img src="https://img.shields.io/badge/TensorFlow-0B1A33?style=flat-square&logo=tensorflow&logoColor=4DA3FF" alt="TensorFlow" />
+<img src="https://img.shields.io/badge/Keras-0B1A33?style=flat-square&logo=keras&logoColor=4DA3FF" alt="Keras" />
+<img src="https://img.shields.io/badge/scikit--learn-0B1A33?style=flat-square&logo=scikitlearn&logoColor=4DA3FF" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/OpenCV-0B1A33?style=flat-square&logo=opencv&logoColor=4DA3FF" alt="OpenCV" />
+<img src="https://img.shields.io/badge/NumPy-0B1A33?style=flat-square&logo=numpy&logoColor=4DA3FF" alt="NumPy" />
+<img src="https://img.shields.io/badge/Pandas-0B1A33?style=flat-square&logo=pandas&logoColor=4DA3FF" alt="Pandas" />
+<img src="https://img.shields.io/badge/Matplotlib-0B1A33?style=flat-square" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/Seaborn-0B1A33?style=flat-square" alt="Seaborn" />
 
-`Keras` `NumPy` `Pandas` `SciPy` `Matplotlib` `Plotly` `MLflow` `Streamlit` `Spark` `Airflow` `Power BI`
+**Backend**<br>
+<img src="https://img.shields.io/badge/FastAPI-0B1A33?style=flat-square&logo=fastapi&logoColor=4DA3FF" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Node.js-0B1A33?style=flat-square&logo=nodedotjs&logoColor=4DA3FF" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express.js-0B1A33?style=flat-square&logo=express&logoColor=4DA3FF" alt="Express.js" />
+<img src="https://img.shields.io/badge/REST%20APIs-0B1A33?style=flat-square" alt="REST APIs" />
 
-</details>
+**Frontend**<br>
+<img src="https://img.shields.io/badge/React-0B1A33?style=flat-square&logo=react&logoColor=4DA3FF" alt="React" />
+<img src="https://img.shields.io/badge/Tailwind%20CSS-0B1A33?style=flat-square&logo=tailwindcss&logoColor=4DA3FF" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Vite-0B1A33?style=flat-square&logo=vite&logoColor=4DA3FF" alt="Vite" />
+<img src="https://img.shields.io/badge/Streamlit-0B1A33?style=flat-square&logo=streamlit&logoColor=4DA3FF" alt="Streamlit" />
+<img src="https://img.shields.io/badge/HTML5-0B1A33?style=flat-square&logo=html5&logoColor=4DA3FF" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-0B1A33?style=flat-square&logo=css&logoColor=4DA3FF" alt="CSS3" />
 
-<details>
-<summary><b>🌐 Web and Backend</b></summary>
-<br>
-<img src="https://skillicons.dev/icons?i=react,redux,tailwind,vite,nodejs,express,fastapi,npm" alt="React, Redux, Tailwind, Vite, Node.js, Express, FastAPI, NPM" />
-<br><br>
+**Databases**<br>
+<img src="https://img.shields.io/badge/MongoDB-0B1A33?style=flat-square&logo=mongodb&logoColor=4DA3FF" alt="MongoDB" />
+<img src="https://img.shields.io/badge/MySQL-0B1A33?style=flat-square&logo=mysql&logoColor=4DA3FF" alt="MySQL" />
+<img src="https://img.shields.io/badge/SQLite-0B1A33?style=flat-square&logo=sqlite&logoColor=4DA3FF" alt="SQLite" />
 
-`EJS` `Chart.js` `Nodemon` `Apache`
+**Tools and platforms**<br>
+<img src="https://img.shields.io/badge/Git-0B1A33?style=flat-square&logo=git&logoColor=4DA3FF" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-0B1A33?style=flat-square&logo=github&logoColor=4DA3FF" alt="GitHub" />
+<img src="https://img.shields.io/badge/Docker-0B1A33?style=flat-square&logo=docker&logoColor=4DA3FF" alt="Docker" />
+<img src="https://img.shields.io/badge/MLflow-0B1A33?style=flat-square&logo=mlflow&logoColor=4DA3FF" alt="MLflow" />
+<img src="https://img.shields.io/badge/Jupyter-0B1A33?style=flat-square&logo=jupyter&logoColor=4DA3FF" alt="Jupyter" />
+<img src="https://img.shields.io/badge/Google%20Colab-0B1A33?style=flat-square&logo=googlecolab&logoColor=4DA3FF" alt="Google Colab" />
+<img src="https://img.shields.io/badge/Postman-0B1A33?style=flat-square&logo=postman&logoColor=4DA3FF" alt="Postman" />
+<img src="https://img.shields.io/badge/VS%20Code-0B1A33?style=flat-square" alt="VS Code" />
 
-</details>
+## Featured projects
 
-<details>
-<summary><b>☁️ Database, Cloud and Tools</b></summary>
-<br>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,aws,vercel,git,github,postman,jest,figma,notion,arduino,raspberrypi" alt="Databases, cloud and tools" />
-<br><br>
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>Enterprise RAG Assistant</h3>
+<p>A Retrieval-Augmented Generation system that answers questions from knowledge-base documents and cites its sources.</p>
+<p><sub>FastAPI, Streamlit, FAISS, BM25 hybrid retrieval, reranking, LLM integration</sub></p>
+<!-- When the repository is public, uncomment:
+<a href="https://github.com/AyushShrivastava2808/Enterprise-Rag-Assistant">View repository</a>
+-->
+</td>
+<td width="50%" valign="top">
+<h3>Multi-Agent Research Copilot</h3>
+<p>A research assistant in which specialized agents gather and validate evidence, then produce structured reports.</p>
+<p><sub>LangGraph, LangChain, Groq, Tavily, FastAPI, Streamlit, SQLAlchemy, SQLite</sub></p>
+<!-- When the repository is public, uncomment:
+<a href="https://github.com/AyushShrivastava2808/Multi-Agent-Copilot">View repository</a>
+-->
+</td>
+</tr>
+</table>
 
-`Render` `Jira` `Adobe`
+| Project | What it does |
+| :-- | :-- |
+| **MediCare**<br><sub>AI-Based Symptom Risk Assessment &amp; Patient Prioritization System</sub> | Sorts symptom-related risk into High, Medium and Low to support patient prioritization. Not a diagnostic tool and not clinically validated. |
+| **Movie Recommendation System** | Machine Learning project that recommends movies. |
+| **Twitter Sentiment Analysis** | NLP project that classifies the sentiment of tweets. |
+| [**DevVerse**](https://github.com/AyushShrivastava2808/Developer-Platform-Website)<br><sub>[Live demo](https://ayushshrivastava2808.github.io/Developer-Platform-Website/)</sub> | Developer community front end with profile and project showcase pages, built with HTML, CSS, JavaScript and Local Storage. |
+| **Velora** | Apple-inspired premium store front end. |
 
-</details>
+## Experience
 
-## 📊 GitHub Stats
+**AI/ML Intern, FlyRank AI**<br>
+Completed an internship capstone project, gaining practical exposure to AI/ML development.<br>
+<sub>Mentor: Mirza Asceric. CEO: Alen Malkoc.</sub>
+
+**AI Intern, AI Club, KIET Technology Business Incubator (KIET TBI)**<br>
+AI internship with the AI Club at KIET TBI.
+
+## Certifications
+
+| Certification | Type |
+| :-- | :-- |
+| AWS Certified Cloud Practitioner | AWS certification |
+| AWS Certified AI Practitioner | AWS certification |
+| FlyRank AI Internship Certificate | Internship |
+| AI Club — KIET TBI Internship Certificate | Internship |
+
+## GitHub statistics
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.shion.dev/api?username=AyushShrivastava2808&theme=tokyonight&hide_border=true&show_icons=true" alt="GitHub stats" />
-<img width="49%" src="https://streak-stats.demolab.com/?user=AyushShrivastava2808&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<details>
-<summary><b>📈 Show top languages and trophies</b></summary>
+<img src="https://github-stats-extended.vercel.app/api?username=AyushShrivastava2808&title_color=4DA3FF&icon_color=4DA3FF&text_color=C0CAD9&bg_color=0B1A33&hide_border=true&show_icons=true" height="165" alt="GitHub statistics for Ayush Shrivastava" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AyushShrivastava2808&title_color=4DA3FF&icon_color=4DA3FF&text_color=C0CAD9&bg_color=0B1A33&hide_border=true&layout=compact&langs_count=6" height="165" alt="Most used languages in public repositories" />
 <br>
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=AyushShrivastava2808&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
-<br>
-<img src="https://github-profile-trophy.vercel.app/?username=AyushShrivastava2808&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" alt="GitHub trophies" />
-</details>
-
-<br>
-
-<img src="https://raw.githubusercontent.com/AyushShrivastava2808/AyushShrivastava2808/output/snake-purple.svg" width="100%" alt="Contribution snake" />
-
-<img src="https://komarev.com/ghpvc/?username=AyushShrivastava2808&color=8B5CF6&style=flat-square&label=Profile+Views" alt="Profile views" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:1a1033&height=120&section=footer" width="100%" alt="" />
-
+<img src="https://streak-stats.demolab.com/?user=AyushShrivastava2808&hide_border=true&background=0B1A33&ring=4DA3FF&fire=4DA3FF&currStreakLabel=4DA3FF&currStreakNum=E6EDF7&sideNums=E6EDF7&sideLabels=C0CAD9&dates=8593A8&stroke=1F3355" height="165" alt="GitHub contribution streak" />
 </div>
+
+## Contribution activity
+
+<img src="https://raw.githubusercontent.com/AyushShrivastava2808/AyushShrivastava2808/output/snake-purple.svg" width="100%" alt="Snake animation moving across the GitHub contribution graph" />
+
+## Connect with me
+
+Open to conversations about AI engineering, internships and software projects.
+
+[LinkedIn](https://www.linkedin.com/in/ayush-shrivastava-3bb48a304) &nbsp;|&nbsp; [Email](mailto:ayushshrivastava2808@gmail.com) &nbsp;|&nbsp; [GitHub](https://github.com/AyushShrivastava2808)
